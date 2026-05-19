@@ -38,3 +38,34 @@ body { font-family: system-ui, sans-serif; background: $background; color: $text
   &__value { font-size: 1.8rem; font-weight: 700; color: $text; }
   &__delta { font-size: 0.85rem; color: $brand; }
 }
+
+.mini-chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  height: 60px;
+  margin-top: 0.75rem;
+
+  &__bar-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+    height: 100%;
+    justify-content: flex-end;
+    gap: 2px;
+  }
+
+  &__bar {
+    width: 100%;
+    border-radius: 3px 3px 0 0;
+    transition: height 0.3s ease;
+    min-height: 4px;
+  }
+
+  &__label {
+    font-size: 0.6rem;
+    color: #64748b;
+    text-align: center;
+  }
+}
