@@ -1,0 +1,40 @@
+@use "variables" as *;
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body { font-family: system-ui, sans-serif; background: $background; color: $text; }
+
+.dashboard {
+  min-height: 100vh;
+  padding: 2.5rem 1.5rem;
+
+  &__heading {
+    font-size: 2rem;
+    font-weight: 800;
+    text-align: center;
+    color: $brand;
+    margin-bottom: 2rem;
+  }
+
+  &__cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1.25rem;
+    max-width: 960px;
+    margin: 0 auto;
+  }
+}
+
+.stat-card {
+  background: $surface;
+  border-radius: $radius-md;
+  padding: 1.5rem;
+  box-shadow: $shadow;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+
+  &__label { font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: $muted; }
+  &__value { font-size: 1.8rem; font-weight: 700; color: $text; }
+  &__delta { font-size: 0.85rem; color: $brand; }
+}
